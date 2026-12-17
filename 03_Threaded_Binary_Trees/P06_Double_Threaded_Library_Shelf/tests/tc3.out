@@ -1,0 +1,4 @@
+Ascending : 1 2 3 4 5 
+Descending: 5 4 3 2 1 
+Query 1: previous = NONE, next = 2
+Query 5: previous = 4, next = NONE

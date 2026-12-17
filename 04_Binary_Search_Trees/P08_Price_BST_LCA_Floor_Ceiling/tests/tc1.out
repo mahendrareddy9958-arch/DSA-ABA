@@ -1,0 +1,8 @@
+LCA(350,450) = 400
+LCA(200,350) = 300
+LCA(200,999): undefined, a price is not in the tree
+Floor(650) = 600
+Floor(100) = NONE
+Ceiling(650) = 700
+Ceiling(900) = NONE
+Range [300,700]: count = 7, sum = 3300

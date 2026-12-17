@@ -1,0 +1,4 @@
+LCA(42,42) = 42
+Floor(42) = 42
+Ceiling(43) = NONE
+Range [0,100]: count = 1, sum = 42

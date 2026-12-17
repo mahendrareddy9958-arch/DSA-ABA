@@ -1,0 +1,6 @@
+Ascending : 10 20 30 40 50 60 70 
+Descending: 70 60 50 40 30 20 10 
+Query 40: previous = 30, next = 50
+Query 10: previous = NONE, next = 20
+Query 70: previous = 60, next = NONE
+Query 35: not on the shelf

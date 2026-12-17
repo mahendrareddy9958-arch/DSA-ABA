@@ -1,0 +1,12 @@
+Duplicate roll number 30 ignored
+Inorder (via threads): 20 30 40 50 60 70 80 
+Thread table (node -> inorder successor):
+  20 -> 30  [thread]
+  30 -> 40
+  40 -> 50  [thread]
+  50 -> 60
+  60 -> 70  [thread]
+  70 -> 80
+  80 -> NULL (largest)
+Roll numbers in [35, 65]: 40 50 60 
+Count = 3 of 7 stored

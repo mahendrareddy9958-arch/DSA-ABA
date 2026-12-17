@@ -1,0 +1,10 @@
+Inorder (via threads): 1 2 3 4 5 6 
+Thread table (node -> inorder successor):
+  1 -> 2  [thread]
+  2 -> 3  [thread]
+  3 -> 4  [thread]
+  4 -> 5  [thread]
+  5 -> 6
+  6 -> NULL (largest)
+Roll numbers in [1, 100]: 1 2 3 4 5 6 
+Count = 6 of 6 stored

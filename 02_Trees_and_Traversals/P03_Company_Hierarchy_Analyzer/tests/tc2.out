@@ -1,0 +1,10 @@
+Preorder   : 7 
+Inorder    : 7 
+Postorder  : 7 
+Level order:
+  Level 0: 7 
+Total employees : 1
+Height (levels) : 1
+Leaf employees  : 1
+Reporting chains (root to leaf):
+  7

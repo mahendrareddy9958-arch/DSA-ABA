@@ -1,0 +1,12 @@
+Inserted 10
+Inserted 5
+Inserted 15
+Inserted 12
+Inserted 18
+Deleted 15
+Deleted 10
+Inorder  : 5 12 18 
+Preorder : 12 5 18 
+Postorder: 5 18 12 
+9-th smallest id does not exist
+Min = 5, Max = 18

@@ -1,0 +1,7 @@
+Symmetric : YES
+Height    : 3 level(s)
+Diameter  : 4 edge(s), 5 node(s) on the longest path
+Level sums:
+  Level 0 sum = 1
+  Level 1 sum = 4
+  Level 2 sum = 14

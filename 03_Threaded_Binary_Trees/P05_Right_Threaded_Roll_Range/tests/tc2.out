@@ -1,0 +1,5 @@
+Inorder (via threads): 10 
+Thread table (node -> inorder successor):
+  10 -> NULL (largest)
+Roll numbers in [1, 5]: (none)
+Count = 0 of 1 stored

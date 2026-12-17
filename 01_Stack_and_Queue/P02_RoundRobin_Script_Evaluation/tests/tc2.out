@@ -1,0 +1,14 @@
+Timeline (quantum = 2)
+  t=  0..  2  A
+  t=  2.. 10  idle
+  t= 10.. 12  B
+  t= 12.. 13  C
+  t= 13.. 14  B
+
+Script    Arrive  Burst  Completion  Turnaround  Waiting
+A              0      2           2           2        0
+B             10      3          14           4        1
+C             11      1          13           2        1
+
+Average turnaround time = 2.67
+Average waiting time    = 0.67
