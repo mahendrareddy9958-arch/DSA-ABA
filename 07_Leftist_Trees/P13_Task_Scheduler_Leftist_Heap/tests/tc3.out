@@ -1,0 +1,12 @@
+Scheduled [1] a (pending: 1)
+Scheduled [1] b (pending: 2)
+Scheduled [1] c (pending: 3)
+Scheduled [1] d (pending: 4)
+      1:c(s=1)
+            1:d(s=1)
+1:a(s=2)
+      1:b(s=1)
+Executing [1] a
+Executing [1] b
+Executing [1] c
+Executing [1] d

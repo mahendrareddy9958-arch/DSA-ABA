@@ -1,0 +1,13 @@
+Hospital A tree (0 patients):
+(empty)
+Hospital B tree (3 patients):
+      2(s=1)
+1(s=2)
+      3(s=1)
+Merged tree (3 patients):
+      2(s=1)
+1(s=2)
+      3(s=1)
+Leftist property valid: YES
+Root = 1, s(root) = 2
+Service order: 1 2 3

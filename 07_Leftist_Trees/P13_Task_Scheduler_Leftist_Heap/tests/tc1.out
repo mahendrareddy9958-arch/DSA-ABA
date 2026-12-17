@@ -1,0 +1,17 @@
+Scheduled [5] backup (pending: 1)
+Scheduled [2] fix_server (pending: 2)
+Scheduled [8] send_mail (pending: 3)
+Scheduled [1] patch_kernel (pending: 4)
+Scheduled [4] index_db (pending: 5)
+      4:index_db(s=1)
+1:patch_kernel(s=2)
+            8:send_mail(s=1)
+      2:fix_server(s=2)
+            5:backup(s=1)
+Next task: [1] patch_kernel
+Executing [1] patch_kernel
+Executing [2] fix_server
+      5:backup(s=1)
+4:index_db(s=2)
+      8:send_mail(s=1)
+Executing [4] index_db

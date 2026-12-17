@@ -1,0 +1,4 @@
+Component 1 (DFS order): 0 1 2 3
+Number of connected components: 1
+Cable loop present: NO
+Redundant cables (m - n + components): 0

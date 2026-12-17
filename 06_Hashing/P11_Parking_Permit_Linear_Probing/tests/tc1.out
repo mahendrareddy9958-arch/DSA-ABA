@@ -1,0 +1,20 @@
+Permit 15 stored in slot 1 (probes: 1)
+Permit 22 stored in slot 2 (probes: 2)
+Permit 8 stored in slot 3 (probes: 3)
+Permit 29 stored in slot 4 (probes: 4)
+Permit 29 found at slot 4 (probes: 4)
+Permit 22 deleted from slot 2
+Permit 29 found at slot 4 (probes: 4)
+Permit 36 stored in slot 2 (probes: 2)
+Permit 15 already exists
+Permit 99 not found (probes: 5)
+  [ 0] -
+  [ 1] 15
+  [ 2] 36
+  [ 3] 8
+  [ 4] 29
+  [ 5] -
+  [ 6] -
+  Load factor = 4/7 = 0.57
+Permit 99 not found, nothing deleted
+Permit -3 stored in slot 5 (probes: 2)

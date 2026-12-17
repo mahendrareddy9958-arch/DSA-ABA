@@ -1,0 +1,7 @@
+BFS order from Majestic: Majestic Cubbon Vidhana Indiranagar Mantri Jayanagar Lalbagh Yelachenahalli
+  0 stop(s) away: Majestic
+  1 stop(s) away: Cubbon Vidhana
+  2 stop(s) away: Indiranagar Mantri
+  3 stop(s) away: Jayanagar
+  4 stop(s) away: Lalbagh Yelachenahalli
+Shortest route (4 hop(s)): Majestic -> Vidhana -> Mantri -> Jayanagar -> Yelachenahalli

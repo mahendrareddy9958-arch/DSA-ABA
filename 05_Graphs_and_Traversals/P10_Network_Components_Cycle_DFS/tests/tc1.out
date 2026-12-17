@@ -1,0 +1,7 @@
+Component 1 (DFS order): 0 1 2
+Component 2 (DFS order): 3 4
+Component 3 (DFS order): 5
+Component 4 (DFS order): 6
+Number of connected components: 4
+Cable loop present: YES
+Redundant cables (m - n + components): 2
