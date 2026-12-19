@@ -1,7 +1,0 @@
-Bucket chain lengths: 0 0 0 0 0 0 0 0 0 0 0 0 1
-Total words    : 3
-Distinct words : 1
-Load factor    : 0.08 (distinct/13 buckets)
-Longest chain  : 1
-Top 1 words:
-  1. hello        3
