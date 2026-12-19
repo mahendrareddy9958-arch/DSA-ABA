@@ -1,6 +1,0 @@
-Permit 1 stored in slot 1 (probes: 1)
-Permit 4 stored in slot 2 (probes: 2)
-Permit 7 stored in slot 0 (probes: 3)
-Permit 10 rejected: table is full
-Permit 4 deleted from slot 2
-Permit 10 stored in slot 2 (probes: 2)
